@@ -13,3 +13,7 @@ pub(crate) mod io;
 pub mod rom;
 /// String utilities.
 pub mod str;
+
+/// FFI bindings for C interoperability.
+#[cfg(feature = "ffi")]
+pub mod ffi;

@@ -8,6 +8,13 @@ repository = "https://github.com/AetiasHax/ds-rom"
 readme = "../README.md"
 description = "Library for extracting/building Nintendo DS ROMs."
 
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[features]
+default = []
+ffi = []
+
 [dependencies]
 bitfield-struct = "0.8.0"
 bitreader = "0.3.8"
